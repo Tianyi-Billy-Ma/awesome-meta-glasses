@@ -24,6 +24,8 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Web Apps for Meta Ray-Ban Display](https://developers.meta.com/wearables/web-apps/) - Standalone web apps on the in-lens display with Neural Band input.
 - [Developer FAQ](https://developers.meta.com/wearables/faq/) - Supported devices and current limits of the developer preview.
 - [Device Access Toolkit Getting Started](https://wearables.developer.meta.com/docs/develop/dat/getting-started-toolkit/) - Setup, Developer Mode and testing with a mock device.
+- [Web Apps Docs](https://wearables.developer.meta.com/docs/develop/webapps) - Input model, simulator and sharing for Meta Ray-Ban Display web apps.
+- [How to Use Meta Neural Band](https://www.meta.com/help/ai-glasses/764536076119235/) - Official guide to the wristband's gestures.
 
 ## SDKs and Developer Tools
 
@@ -36,6 +38,8 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [meta_glasses_webmcp](https://github.com/meta/meta_glasses_webmcp) - Official WebMCP samples that let Meta AI call tools in Display web apps. ![GitHub stars](https://img.shields.io/github/stars/meta/meta_glasses_webmcp?style=flat-square&label=%E2%AD%90)
 - [qemu-wearables](https://github.com/facebookincubator/qemu-wearables) - QEMU fork for emulating Meta wearable devices. ![GitHub stars](https://img.shields.io/github/stars/facebookincubator/qemu-wearables?style=flat-square&label=%E2%AD%90)
 - [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) - One API for Meta Ray-Ban and other smart glasses. ![GitHub stars](https://img.shields.io/github/stars/hkust-spark/xg-glass-sdk?style=flat-square&label=%E2%AD%90)
+- [Visor Development Kit](https://github.com/macedonga/visor-kit) - Use the glasses and Neural Band from your own code through Visor. ![GitHub stars](https://img.shields.io/github/stars/macedonga/visor-kit?style=flat-square&label=%E2%AD%90)
+- [WASD](https://github.com/prasanthsasikumar/WASD) - Preview a web app as it looks on the Display glasses, in the browser. ![GitHub stars](https://img.shields.io/github/stars/prasanthsasikumar/WASD?style=flat-square&label=%E2%AD%90)
 
 ## Apps and Integrations
 
@@ -44,6 +48,9 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [CJ](https://github.com/GhanshyamPaunikar/rayban-meta-god-mode) - Wake-word assistant that books rides and runs Mac and smart home actions. ![GitHub stars](https://img.shields.io/github/stars/GhanshyamPaunikar/rayban-meta-god-mode?style=flat-square&label=%E2%AD%90)
 - [Visor](https://github.com/macedonga/visor) - Independent client that talks to the glasses over their own Bluetooth and Wi-Fi protocol. ![GitHub stars](https://img.shields.io/github/stars/macedonga/visor?style=flat-square&label=%E2%AD%90)
 - [MetaLens AI](https://github.com/przemek-nowicki/meta-lens-ai) - Livestream from the glasses to YouTube, Twitch or any RTMP server. ![GitHub stars](https://img.shields.io/github/stars/przemek-nowicki/meta-lens-ai?style=flat-square&label=%E2%AD%90)
+- [SpecBridge](https://github.com/jasondukes/SpecBridge) - iOS app that streams the glasses' camera to Twitch. ![GitHub stars](https://img.shields.io/github/stars/jasondukes/SpecBridge?style=flat-square&label=%E2%AD%90)
+- [Meta G-Link Direct](https://github.com/RandyNorthrup/meta-g-link-direct) - Use Ray-Ban Meta Gen 2 as a camera and microphone in OBS Studio. ![GitHub stars](https://img.shields.io/github/stars/RandyNorthrup/meta-g-link-direct?style=flat-square&label=%E2%AD%90)
+- [rayban-meta-mac](https://github.com/yass-dev/rayban-meta-mac) - Import full-quality photos and videos to a Mac without a phone. ![GitHub stars](https://img.shields.io/github/stars/yass-dev/rayban-meta-mac?style=flat-square&label=%E2%AD%90)
 
 ## AI Assistants and Agents
 
@@ -75,11 +82,13 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Build for Display Glasses](https://developers.meta.com/blog/build-for-display-glasses/) - Getting started with Meta Ray-Ban Display web apps.
 - [How to Build for AI Glasses](https://developers.meta.com/blog/meta-connect-recap-ai-glasses/) - Developer recap of Meta Connect.
 - [Building for AI Glasses: A Path for Every Builder](https://developers.meta.com/resources/videos/building-for-ai-glasses-a-path-for-every-builder) - Meta Connect 2026 session on the ways to build for the glasses.
+- [Meta Connect 2026 Recap](https://developers.meta.com/blog/meta-connect-recap/) - Developer announcements, including the toolkit's 1.0 release and WebMCP.
 
 ## News and Community
 
 - [UploadVR](https://uploadvr.com/category/ar-hardware-tech/) - AR hardware news, including Meta glasses launches and SDK changes.
 - [Road to VR](https://www.roadtovr.com/) - XR industry news and hardware analysis.
+- [Meta Community Forums: AI Glasses](https://communityforums.atmeta.com/ai-glasses-2) - Official forum with boards for owners, developers and creators.
 
 ## Privacy
 
