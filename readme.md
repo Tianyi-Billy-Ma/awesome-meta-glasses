@@ -22,6 +22,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Wearables Device Access Toolkit](https://developers.meta.com/wearables/device-access-toolkit/) - Lets mobile apps use the glasses' camera, microphones and speakers.
 - [Web Apps for Meta Ray-Ban Display](https://developers.meta.com/wearables/web-apps/) - Standalone web apps on the in-lens display with Neural Band input.
 - [Developer FAQ](https://developers.meta.com/wearables/faq/) - Supported devices and current limits of the developer preview.
+- [Device Access Toolkit Getting Started](https://wearables.developer.meta.com/docs/develop/dat/getting-started-toolkit/) - Setup, Developer Mode and testing with a mock device.
 
 ## SDKs and Developer Tools
 
@@ -31,12 +32,17 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [meta-ray-ban-display-ui-toolkit-web](https://github.com/meta/meta-ray-ban-display-ui-toolkit-web) - Meta Ray-Ban Display design system as React components.
 - [flutter_meta_wearables_dat](https://github.com/rodcone/flutter_meta_wearables_dat) - Flutter plugin for the Device Access Toolkit.
 - [Spectra](https://github.com/jacksonmafra-umain/spectra) - Kotlin Multiplatform wrapper for the Device Access Toolkit.
+- [meta_glasses_webmcp](https://github.com/meta/meta_glasses_webmcp) - Official WebMCP samples that let Meta AI call tools in Display web apps.
+- [qemu-wearables](https://github.com/facebookincubator/qemu-wearables) - QEMU fork for emulating Meta wearable devices.
+- [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) - One API for Meta Ray-Ban and other smart glasses.
 
 ## Apps and Integrations
 
 - [GlassFlow](https://github.com/Intent-Lab/GlassFlow) - Live transcription with speaker labels and an assistant.
 - [NoteBuddy](https://github.com/Alphonso84/RayBan_Meta_NoteBuddy) - iOS study tool that scans documents hands-free.
 - [CJ](https://github.com/GhanshyamPaunikar/rayban-meta-god-mode) - Wake-word assistant that books rides and runs Mac and smart home actions.
+- [Visor](https://github.com/macedonga/visor) - Independent client that talks to the glasses over their own Bluetooth and Wi-Fi protocol.
+- [MetaLens AI](https://github.com/przemek-nowicki/meta-lens-ai) - Livestream from the glasses to YouTube, Twitch or any RTMP server.
 
 ## AI Assistants and Agents
 
@@ -45,6 +51,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [OpenGlasses](https://github.com/straff2002/OpenGlasses) - Private assistant across iPhone, AirPods, Apple Watch and Meta glasses.
 - [Vision Claude](https://github.com/mrdulasolutions/visionclaude) - Streams the glasses' camera to Claude over MCP.
 - [meta-glasses-ios-openai](https://github.com/kirill-markin/meta-glasses-ios-openai) - SwiftUI voice assistant on the OpenAI Realtime API.
+- [TurboMeta](https://github.com/Turbo1123/turbometa-rayban-ai) - Multimodal AI assistant with full Chinese-language support.
 
 ## Hardware and Neural Band
 
@@ -58,6 +65,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Explore What's Possible with the Device Access Toolkit](https://developers.meta.com/blog/explore-whats-possible-with-wearables-device-access-toolkit/) - Official walkthrough of example use cases.
 - [Build for Display Glasses](https://developers.meta.com/blog/build-for-display-glasses/) - Getting started with Meta Ray-Ban Display web apps.
 - [How to Build for AI Glasses](https://developers.meta.com/blog/meta-connect-recap-ai-glasses/) - Developer recap of Meta Connect.
+- [Building for AI Glasses: A Path for Every Builder](https://developers.meta.com/resources/videos/building-for-ai-glasses-a-path-for-every-builder) - Meta Connect 2026 session on the ways to build for the glasses.
 
 ## News and Community
 
