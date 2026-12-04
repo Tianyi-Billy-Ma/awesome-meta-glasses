@@ -1,0 +1,5 @@
+- [ ] One item per pull request, added at the bottom of its section.
+- [ ] Format is `- [Name](link) - Description.`
+- [ ] The resource works with current Meta glasses or the Neural Band.
+- [ ] The link points to the original source, with no affiliate or tracking parameters.
+- [ ] The project is maintained (not archived, a commit within the last 12 months).
