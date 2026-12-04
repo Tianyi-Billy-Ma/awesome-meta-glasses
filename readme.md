@@ -13,6 +13,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Hardware and Neural Band](#hardware-and-neural-band)
 - [Tutorials and Talks](#tutorials-and-talks)
 - [News and Community](#news-and-community)
+- [Privacy](#privacy)
 
 ## Official Resources
 
@@ -52,6 +53,10 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Vision Claude](https://github.com/mrdulasolutions/visionclaude) - Streams the glasses' camera to Claude over MCP.
 - [meta-glasses-ios-openai](https://github.com/kirill-markin/meta-glasses-ios-openai) - SwiftUI voice assistant on the OpenAI Realtime API.
 - [TurboMeta](https://github.com/Turbo1123/turbometa-rayban-ai) - Multimodal AI assistant with full Chinese-language support.
+- [Ronie Go](https://github.com/raunakpatil/smart-glasses-ai-agent) - Wake-word agent that works with several models and controls a TV and laptop.
+- [Tupo Vision](https://github.com/KeonyRus/tupo_vision) - Android app that swaps Meta AI for ChatGPT or Gemini with camera access.
+- [Max AI Assistant](https://github.com/maxaistudios/max-ai-assistant) - iOS assistant with long-term memory and a searchable gallery of what you saw.
+- [Hermes Glasses](https://github.com/prasanthsasikumar/hermes-glasses) - Voice assistant with on-device transcription for Meta and other glasses.
 
 ## Hardware and Neural Band
 
@@ -71,6 +76,10 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 
 - [UploadVR](https://uploadvr.com/category/ar-hardware-tech/) - AR hardware news, including Meta glasses launches and SDK changes.
 - [Road to VR](https://www.roadtovr.com/) - XR industry news and hardware analysis.
+
+## Privacy
+
+- [Nearby Glasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - App that warns you when smart glasses are nearby.
 
 ## Related Lists
 
