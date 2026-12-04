@@ -27,42 +27,46 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 
 ## SDKs and Developer Tools
 
-- [meta-wearables-dat-ios](https://github.com/meta/meta-wearables-dat-ios) - Official Device Access Toolkit for iOS.
-- [meta-wearables-dat-android](https://github.com/meta/meta-wearables-dat-android) - Official Device Access Toolkit for Android.
-- [meta-wearables-webapp](https://github.com/meta/meta-wearables-webapp) - Official toolkit for building Meta Ray-Ban Display web apps.
-- [meta-ray-ban-display-ui-toolkit-web](https://github.com/meta/meta-ray-ban-display-ui-toolkit-web) - Meta Ray-Ban Display design system as React components.
-- [flutter_meta_wearables_dat](https://github.com/rodcone/flutter_meta_wearables_dat) - Flutter plugin for the Device Access Toolkit.
-- [Spectra](https://github.com/jacksonmafra-umain/spectra) - Kotlin Multiplatform wrapper for the Device Access Toolkit.
-- [meta_glasses_webmcp](https://github.com/meta/meta_glasses_webmcp) - Official WebMCP samples that let Meta AI call tools in Display web apps.
-- [qemu-wearables](https://github.com/facebookincubator/qemu-wearables) - QEMU fork for emulating Meta wearable devices.
-- [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) - One API for Meta Ray-Ban and other smart glasses.
+- [meta-wearables-dat-ios](https://github.com/meta/meta-wearables-dat-ios) - Official Device Access Toolkit for iOS. ![GitHub stars](https://img.shields.io/github/stars/meta/meta-wearables-dat-ios?style=flat-square&label=%E2%AD%90)
+- [meta-wearables-dat-android](https://github.com/meta/meta-wearables-dat-android) - Official Device Access Toolkit for Android. ![GitHub stars](https://img.shields.io/github/stars/meta/meta-wearables-dat-android?style=flat-square&label=%E2%AD%90)
+- [meta-wearables-webapp](https://github.com/meta/meta-wearables-webapp) - Official toolkit for building Meta Ray-Ban Display web apps. ![GitHub stars](https://img.shields.io/github/stars/meta/meta-wearables-webapp?style=flat-square&label=%E2%AD%90)
+- [meta-ray-ban-display-ui-toolkit-web](https://github.com/meta/meta-ray-ban-display-ui-toolkit-web) - Meta Ray-Ban Display design system as React components. ![GitHub stars](https://img.shields.io/github/stars/meta/meta-ray-ban-display-ui-toolkit-web?style=flat-square&label=%E2%AD%90)
+- [flutter_meta_wearables_dat](https://github.com/rodcone/flutter_meta_wearables_dat) - Flutter plugin for the Device Access Toolkit. ![GitHub stars](https://img.shields.io/github/stars/rodcone/flutter_meta_wearables_dat?style=flat-square&label=%E2%AD%90)
+- [Spectra](https://github.com/jacksonmafra-umain/spectra) - Kotlin Multiplatform wrapper for the Device Access Toolkit. ![GitHub stars](https://img.shields.io/github/stars/jacksonmafra-umain/spectra?style=flat-square&label=%E2%AD%90)
+- [meta_glasses_webmcp](https://github.com/meta/meta_glasses_webmcp) - Official WebMCP samples that let Meta AI call tools in Display web apps. ![GitHub stars](https://img.shields.io/github/stars/meta/meta_glasses_webmcp?style=flat-square&label=%E2%AD%90)
+- [qemu-wearables](https://github.com/facebookincubator/qemu-wearables) - QEMU fork for emulating Meta wearable devices. ![GitHub stars](https://img.shields.io/github/stars/facebookincubator/qemu-wearables?style=flat-square&label=%E2%AD%90)
+- [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) - One API for Meta Ray-Ban and other smart glasses. ![GitHub stars](https://img.shields.io/github/stars/hkust-spark/xg-glass-sdk?style=flat-square&label=%E2%AD%90)
 
 ## Apps and Integrations
 
-- [GlassFlow](https://github.com/Intent-Lab/GlassFlow) - Live transcription with speaker labels and an assistant.
-- [NoteBuddy](https://github.com/Alphonso84/RayBan_Meta_NoteBuddy) - iOS study tool that scans documents hands-free.
-- [CJ](https://github.com/GhanshyamPaunikar/rayban-meta-god-mode) - Wake-word assistant that books rides and runs Mac and smart home actions.
-- [Visor](https://github.com/macedonga/visor) - Independent client that talks to the glasses over their own Bluetooth and Wi-Fi protocol.
-- [MetaLens AI](https://github.com/przemek-nowicki/meta-lens-ai) - Livestream from the glasses to YouTube, Twitch or any RTMP server.
+- [GlassFlow](https://github.com/Intent-Lab/GlassFlow) - Live transcription with speaker labels and an assistant. ![GitHub stars](https://img.shields.io/github/stars/Intent-Lab/GlassFlow?style=flat-square&label=%E2%AD%90)
+- [NoteBuddy](https://github.com/Alphonso84/RayBan_Meta_NoteBuddy) - iOS study tool that scans documents hands-free. ![GitHub stars](https://img.shields.io/github/stars/Alphonso84/RayBan_Meta_NoteBuddy?style=flat-square&label=%E2%AD%90)
+- [CJ](https://github.com/GhanshyamPaunikar/rayban-meta-god-mode) - Wake-word assistant that books rides and runs Mac and smart home actions. ![GitHub stars](https://img.shields.io/github/stars/GhanshyamPaunikar/rayban-meta-god-mode?style=flat-square&label=%E2%AD%90)
+- [Visor](https://github.com/macedonga/visor) - Independent client that talks to the glasses over their own Bluetooth and Wi-Fi protocol. ![GitHub stars](https://img.shields.io/github/stars/macedonga/visor?style=flat-square&label=%E2%AD%90)
+- [MetaLens AI](https://github.com/przemek-nowicki/meta-lens-ai) - Livestream from the glasses to YouTube, Twitch or any RTMP server. ![GitHub stars](https://img.shields.io/github/stars/przemek-nowicki/meta-lens-ai?style=flat-square&label=%E2%AD%90)
 
 ## AI Assistants and Agents
 
-- [VisionClaw](https://github.com/Intent-Lab/VisionClaw) - Real-time voice and vision agent built on Gemini.
-- [OpenVision](https://github.com/rayl15/OpenVision) - iOS app that connects the glasses to on-device and cloud AI backends.
-- [OpenGlasses](https://github.com/straff2002/OpenGlasses) - Private assistant across iPhone, AirPods, Apple Watch and Meta glasses.
-- [Vision Claude](https://github.com/mrdulasolutions/visionclaude) - Streams the glasses' camera to Claude over MCP.
-- [meta-glasses-ios-openai](https://github.com/kirill-markin/meta-glasses-ios-openai) - SwiftUI voice assistant on the OpenAI Realtime API.
-- [TurboMeta](https://github.com/Turbo1123/turbometa-rayban-ai) - Multimodal AI assistant with full Chinese-language support.
-- [Ronie Go](https://github.com/raunakpatil/smart-glasses-ai-agent) - Wake-word agent that works with several models and controls a TV and laptop.
-- [Tupo Vision](https://github.com/KeonyRus/tupo_vision) - Android app that swaps Meta AI for ChatGPT or Gemini with camera access.
-- [Max AI Assistant](https://github.com/maxaistudios/max-ai-assistant) - iOS assistant with long-term memory and a searchable gallery of what you saw.
-- [Hermes Glasses](https://github.com/prasanthsasikumar/hermes-glasses) - Voice assistant with on-device transcription for Meta and other glasses.
+- [VisionClaw](https://github.com/Intent-Lab/VisionClaw) - Real-time voice and vision agent built on Gemini. ![GitHub stars](https://img.shields.io/github/stars/Intent-Lab/VisionClaw?style=flat-square&label=%E2%AD%90)
+- [OpenVision](https://github.com/rayl15/OpenVision) - iOS app that connects the glasses to on-device and cloud AI backends. ![GitHub stars](https://img.shields.io/github/stars/rayl15/OpenVision?style=flat-square&label=%E2%AD%90)
+- [OpenGlasses](https://github.com/straff2002/OpenGlasses) - Private assistant across iPhone, AirPods, Apple Watch and Meta glasses. ![GitHub stars](https://img.shields.io/github/stars/straff2002/OpenGlasses?style=flat-square&label=%E2%AD%90)
+- [Vision Claude](https://github.com/mrdulasolutions/visionclaude) - Streams the glasses' camera to Claude over MCP. ![GitHub stars](https://img.shields.io/github/stars/mrdulasolutions/visionclaude?style=flat-square&label=%E2%AD%90)
+- [meta-glasses-ios-openai](https://github.com/kirill-markin/meta-glasses-ios-openai) - SwiftUI voice assistant on the OpenAI Realtime API. ![GitHub stars](https://img.shields.io/github/stars/kirill-markin/meta-glasses-ios-openai?style=flat-square&label=%E2%AD%90)
+- [TurboMeta](https://github.com/Turbo1123/turbometa-rayban-ai) - Multimodal AI assistant with full Chinese-language support. ![GitHub stars](https://img.shields.io/github/stars/Turbo1123/turbometa-rayban-ai?style=flat-square&label=%E2%AD%90)
+- [Ronie Go](https://github.com/raunakpatil/smart-glasses-ai-agent) - Wake-word agent that works with several models and controls a TV and laptop. ![GitHub stars](https://img.shields.io/github/stars/raunakpatil/smart-glasses-ai-agent?style=flat-square&label=%E2%AD%90)
+- [Tupo Vision](https://github.com/KeonyRus/tupo_vision) - Android app that swaps Meta AI for ChatGPT or Gemini with camera access. ![GitHub stars](https://img.shields.io/github/stars/KeonyRus/tupo_vision?style=flat-square&label=%E2%AD%90)
+- [Max AI Assistant](https://github.com/maxaistudios/max-ai-assistant) - iOS assistant with long-term memory and a searchable gallery of what you saw. ![GitHub stars](https://img.shields.io/github/stars/maxaistudios/max-ai-assistant?style=flat-square&label=%E2%AD%90)
+- [Hermes Glasses](https://github.com/prasanthsasikumar/hermes-glasses) - Voice assistant with on-device transcription for Meta and other glasses. ![GitHub stars](https://img.shields.io/github/stars/prasanthsasikumar/hermes-glasses?style=flat-square&label=%E2%AD%90)
+- [OpenGlass](https://github.com/DarlingtonDeveloper/OpenGlass) - VisionClaw-style assistant that runs actions through OpenClaw. ![GitHub stars](https://img.shields.io/github/stars/DarlingtonDeveloper/OpenGlass?style=flat-square&label=%E2%AD%90)
+- [GlassesOpenClaw](https://github.com/zhanghaonan777/GlassesOpenClaw) - Gemini Live voice and vision with actions on your Mac, based on VisionClaw. ![GitHub stars](https://img.shields.io/github/stars/zhanghaonan777/GlassesOpenClaw?style=flat-square&label=%E2%AD%90)
+- [NixClaw](https://github.com/arniesaha/NixClaw) - VisionClaw fork with glasses, phone-camera and voice-only modes. ![GitHub stars](https://img.shields.io/github/stars/arniesaha/NixClaw?style=flat-square&label=%E2%AD%90)
+- [Meta-Rock](https://github.com/fernandosilvot/aws-bedrock-meta-glasses) - Android voice assistant on AWS Bedrock. ![GitHub stars](https://img.shields.io/github/stars/fernandosilvot/aws-bedrock-meta-glasses?style=flat-square&label=%E2%AD%90)
 
 ## Hardware and Neural Band
 
-- [generic-neuromotor-interface](https://github.com/facebookresearch/generic-neuromotor-interface) - Meta's sEMG data and model code behind the Neural Band.
-- [neurband](https://github.com/jlcjak/neurband) - Open 8-channel sEMG wristband inspired by the Neural Band.
-- [kinesis](https://github.com/callbacked/kinesis) - Experimental macOS controls driven by the Neural Band.
+- [generic-neuromotor-interface](https://github.com/facebookresearch/generic-neuromotor-interface) - Meta's sEMG data and model code behind the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/facebookresearch/generic-neuromotor-interface?style=flat-square&label=%E2%AD%90)
+- [neurband](https://github.com/jlcjak/neurband) - Open 8-channel sEMG wristband inspired by the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/jlcjak/neurband?style=flat-square&label=%E2%AD%90)
+- [kinesis](https://github.com/callbacked/kinesis) - Experimental macOS controls driven by the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/callbacked/kinesis?style=flat-square&label=%E2%AD%90)
 
 ## Tutorials and Talks
 
@@ -79,12 +83,12 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 
 ## Privacy
 
-- [Nearby Glasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - App that warns you when smart glasses are nearby.
+- [Nearby Glasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - App that warns you when smart glasses are nearby. ![GitHub stars](https://img.shields.io/github/stars/yjeanrenaud/yj_nearbyglasses?style=flat-square&label=%E2%AD%90)
 
 ## Related Lists
 
-- [Awesome AI Smart Glasses Papers](https://github.com/xandery-geek/Awesome-AI-Smart-Glasses-Papers) - Research papers on AI smart glasses.
-- [Awesome Ego Video Datasets](https://github.com/player0718/awesome-ego-video-datasets) - Egocentric video datasets.
+- [Awesome AI Smart Glasses Papers](https://github.com/xandery-geek/Awesome-AI-Smart-Glasses-Papers) - Research papers on AI smart glasses. ![GitHub stars](https://img.shields.io/github/stars/xandery-geek/Awesome-AI-Smart-Glasses-Papers?style=flat-square&label=%E2%AD%90)
+- [Awesome Ego Video Datasets](https://github.com/player0718/awesome-ego-video-datasets) - Egocentric video datasets. ![GitHub stars](https://img.shields.io/github/stars/player0718/awesome-ego-video-datasets?style=flat-square&label=%E2%AD%90)
 
 ## Contributing
 
