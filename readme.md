@@ -26,6 +26,8 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [Device Access Toolkit Getting Started](https://wearables.developer.meta.com/docs/develop/dat/getting-started-toolkit/) - Setup, Developer Mode and testing with a mock device.
 - [Web Apps Docs](https://wearables.developer.meta.com/docs/develop/webapps) - Input model, simulator and sharing for Meta Ray-Ban Display web apps.
 - [How to Use Meta Neural Band](https://www.meta.com/help/ai-glasses/764536076119235/) - Official guide to the wristband's gestures.
+- [Display Access Overview](https://wearables.developer.meta.com/docs/develop/dat/display-overview/) - Send UI from a phone app to the Meta Ray-Ban Display screen.
+- [Docs for LLMs](https://wearables.developer.meta.com/llms.txt) - The full developer docs as one text file for coding agents.
 
 ## SDKs and Developer Tools
 
@@ -51,6 +53,9 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [SpecBridge](https://github.com/jasondukes/SpecBridge) - iOS app that streams the glasses' camera to Twitch. ![GitHub stars](https://img.shields.io/github/stars/jasondukes/SpecBridge?style=social)
 - [Meta G-Link Direct](https://github.com/RandyNorthrup/meta-g-link-direct) - Use Ray-Ban Meta Gen 2 as a camera and microphone in OBS Studio. ![GitHub stars](https://img.shields.io/github/stars/RandyNorthrup/meta-g-link-direct?style=social)
 - [rayban-meta-mac](https://github.com/yass-dev/rayban-meta-mac) - Import full-quality photos and videos to a Mac without a phone. ![GitHub stars](https://img.shields.io/github/stars/yass-dev/rayban-meta-mac?style=social)
+- [FirstSight](https://github.com/safishamsi/FirstSight) - First-aid guidance with contactless heart rate and a Gemini voice agent. ![GitHub stars](https://img.shields.io/github/stars/safishamsi/FirstSight?style=social)
+- [MetaStream](https://github.com/saeedkolivand/meta-stream) - Mobile IRL streaming studio that can use the glasses as a camera. ![GitHub stars](https://img.shields.io/github/stars/saeedkolivand/meta-stream?style=social)
+- [Meta Vision Glasses](https://github.com/Cattn/meta-vision-glasses) - Messenger bot that answers questions about photos sent from the glasses. ![GitHub stars](https://img.shields.io/github/stars/Cattn/meta-vision-glasses?style=social)
 
 ## AI Assistants and Agents
 
@@ -74,6 +79,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [generic-neuromotor-interface](https://github.com/facebookresearch/generic-neuromotor-interface) - Meta's sEMG data and model code behind the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/facebookresearch/generic-neuromotor-interface?style=social)
 - [neurband](https://github.com/jlcjak/neurband) - Open 8-channel sEMG wristband inspired by the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/jlcjak/neurband?style=social)
 - [kinesis](https://github.com/callbacked/kinesis) - Experimental macOS controls driven by the Neural Band. ![GitHub stars](https://img.shields.io/github/stars/callbacked/kinesis?style=social)
+- [rayban-meta-linux](https://github.com/MoTechnocious/rayban-meta-linux) - Use Ray-Ban Meta Gen 2 on Linux, with notes on the Bluetooth control channel. ![GitHub stars](https://img.shields.io/github/stars/MoTechnocious/rayban-meta-linux?style=social)
 
 ## Tutorials and Talks
 
@@ -83,6 +89,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 - [How to Build for AI Glasses](https://developers.meta.com/blog/meta-connect-recap-ai-glasses/) - Developer recap of Meta Connect.
 - [Building for AI Glasses: A Path for Every Builder](https://developers.meta.com/resources/videos/building-for-ai-glasses-a-path-for-every-builder) - Meta Connect 2026 session on the ways to build for the glasses.
 - [Meta Connect 2026 Recap](https://developers.meta.com/blog/meta-connect-recap/) - Developer announcements, including the toolkit's 1.0 release and WebMCP.
+- [Developer State of the Union 2026](https://developers.meta.com/resources/videos/developer-state-of-the-union-2026/) - Meta Connect 2026 developer keynote.
 
 ## News and Community
 
@@ -93,6 +100,7 @@ A curated list of SDKs, apps, AI assistants, hardware projects and guides for de
 ## Privacy
 
 - [Nearby Glasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - App that warns you when smart glasses are nearby. ![GitHub stars](https://img.shields.io/github/stars/yjeanrenaud/yj_nearbyglasses?style=social)
+- [NoPeek](https://github.com/getnopeek/nopeek-android) - Android Bluetooth scanner that flags nearby smart glasses and headsets. ![GitHub stars](https://img.shields.io/github/stars/getnopeek/nopeek-android?style=social)
 
 ## Related Lists
 
